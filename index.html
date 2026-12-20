@@ -12,10 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 
   <style>
-    /* ==========================================================
-       1. COLOURS
-       Change a colour here and it changes across the whole site.
-       ========================================================== */
+    /* Colours: change a value here to recolour the whole site. */
     :root {
       color-scheme: dark;
       --black:      #000;
@@ -31,9 +28,7 @@
     }
 
 
-    /* ==========================================================
-       2. BASE STYLES (apply to the whole page)
-       ========================================================== */
+    /* Base styles for the whole page. */
     * {
       box-sizing: border-box;
       min-width: 0;
@@ -86,9 +81,7 @@
     }
 
 
-    /* ==========================================================
-       3. BACKGROUND: still blue grid + two soft glows
-       ========================================================== */
+    /* Background: a still blue grid with two soft glows. */
     body::before {
       content: "";
       position: fixed;
@@ -118,9 +111,7 @@
     }
 
 
-    /* ==========================================================
-       4. LAYOUT HELPERS
-       ========================================================== */
+    /* Layout helpers shared by all sections. */
 
     /* A full-width section with comfortable spacing */
     .section {
@@ -147,9 +138,7 @@
     }
 
 
-    /* ==========================================================
-       5. BUTTONS
-       ========================================================== */
+    /* Buttons. */
     .button {
       display: inline-flex;
       align-items: center;
@@ -181,9 +170,7 @@
     }
 
 
-    /* ==========================================================
-       6. TOP MENU
-       ========================================================== */
+    /* Top menu that stays visible while scrolling. */
     .menu {
       position: sticky;        /* stays at the top while scrolling */
       top: 0;
@@ -230,9 +217,7 @@
     }
 
 
-    /* ==========================================================
-       7. HERO (the first screen: name + network diagram)
-       ========================================================== */
+    /* Hero: name, intro and network diagram. */
     .hero {
       min-height: calc(100vh - 72px);
       display: flex;
@@ -309,7 +294,7 @@
       100% { box-shadow: 0 0 0 0    rgba(61, 220, 151, 0); }
     }
 
-    /* --- Network lab diagram (SVG) --- */
+    /* Network lab diagram. */
     .lab-figure {
       margin: 0;
     }
@@ -363,9 +348,7 @@
     }
 
 
-    /* ==========================================================
-       8. ABOUT
-       ========================================================== */
+    /* About section. */
     .about-columns {
       display: grid;
       grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
@@ -406,9 +389,7 @@
     }
 
 
-    /* ==========================================================
-       9. SKILLS
-       ========================================================== */
+    /* Skills section. */
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -456,9 +437,7 @@
     }
 
 
-    /* ==========================================================
-       10. EXPERIENCE
-       ========================================================== */
+    /* Experience section. */
     .job {
       display: grid;
       grid-template-columns: 220px minmax(0, 1fr);
@@ -504,9 +483,7 @@
     }
 
 
-    /* ==========================================================
-       11. PROJECTS (each one is a list of numbered steps)
-       ========================================================== */
+    /* Projects, shown as numbered steps. */
     .project {
       margin-top: 44px;
       border: 1px solid var(--border);
@@ -658,9 +635,7 @@
     }
 
 
-    /* ==========================================================
-       12. CERTIFICATIONS
-       ========================================================== */
+    /* Certifications section. */
     .cert-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -687,9 +662,7 @@
     }
 
 
-    /* ==========================================================
-       13. CONTACT + FOOTER
-       ========================================================== */
+    /* Contact section and footer. */
     .contact {
       text-align: center;
     }
@@ -752,9 +725,7 @@
     }
 
 
-    /* ==========================================================
-       14. VISITORS WHO TURN OFF ANIMATIONS IN THEIR SYSTEM SETTINGS
-       ========================================================== */
+    /* Turn off animations for visitors who disabled them in system settings. */
     @media (prefers-reduced-motion: reduce) {
       html                  { scroll-behavior: auto; }
       .availability-dot     { animation: none; }
@@ -765,7 +736,7 @@
 
 <body>
 
-  <!-- ============ TOP MENU ============ -->
+  <!-- Top menu -->
   <nav class="menu">
     <a class="logo" href="#top">akmal<span>.</span>yerzakov</a>
     <div class="menu-links">
@@ -779,7 +750,7 @@
   </nav>
 
 
-  <!-- ============ HERO: name, intro and network diagram ============ -->
+  <!-- Hero: name, intro and network diagram -->
   <header class="hero section" id="top">
     <div class="container hero-columns">
 
@@ -898,7 +869,7 @@
   </header>
 
 
-  <!-- ============ ABOUT ============ -->
+  <!-- About -->
   <section class="section" id="about">
     <div class="container about-columns">
       <div>
@@ -942,7 +913,7 @@
   </section>
 
 
-  <!-- ============ SKILLS (cards are filled in by the script at the bottom) ============ -->
+  <!-- Skills (filled in by the script below) -->
   <section class="section section-tinted" id="skills">
     <div class="container">
       <h2>Technical skills</h2>
@@ -952,7 +923,7 @@
   </section>
 
 
-  <!-- ============ EXPERIENCE ============ -->
+  <!-- Experience -->
   <section class="section" id="experience">
     <div class="container">
       <h2>Experience</h2>
@@ -976,7 +947,7 @@
   </section>
 
 
-  <!-- ============ PROJECTS (filled in by the script at the bottom) ============ -->
+  <!-- Projects (filled in by the script below) -->
   <section class="section" id="projects">
     <div class="container">
       <h2>Projects, step by step</h2>
@@ -986,7 +957,7 @@
   </section>
 
 
-  <!-- ============ CERTIFICATIONS (filled in by the script at the bottom) ============ -->
+  <!-- Certifications (filled in by the script below) -->
   <section class="section section-tinted" id="certifications">
     <div class="container">
       <h2>Certifications</h2>
@@ -995,7 +966,7 @@
   </section>
 
 
-  <!-- ============ CONTACT ============ -->
+  <!-- Contact -->
   <section class="section contact" id="contact">
     <div class="container">
       <h2>Let's talk</h2>
@@ -1019,7 +990,7 @@
   </section>
 
 
-  <!-- ============ FOOTER ============ -->
+  <!-- Footer -->
   <footer class="site-footer">
     <span>© 2026 Akmal Yerzakov</span>
     <span>Tashkent, Uzbekistan</span>
@@ -1031,11 +1002,7 @@
 
 
   <script>
-    /* =============================================================
-       PART 1: CONTENT
-       To add a skill, project step or certificate, edit these lists.
-       The page builds the cards from them automatically.
-       ============================================================= */
+    /* Content: edit these lists to change skills, projects and certificates. */
 
     const SKILLS = [
       { title: "Networking",         tools: ["VLANs", "Routing", "Subnetting", "Cisco Packet Tracer"], note: "CCNA practice" },
@@ -1086,11 +1053,9 @@
     ];
 
 
-    /* =============================================================
-       PART 2: BUILD THE CARDS FROM THE LISTS ABOVE
-       ============================================================= */
+    /* Build the cards from the lists above. */
 
-    // --- Skills ---
+    // Skill cards.
     function skillCardHTML(skill) {
       const tags = skill.tools.map(tool => `<span class="tag">${tool}</span>`).join("");
       const note = skill.note ? `<p>${skill.note}</p>` : "";
@@ -1105,7 +1070,7 @@
     document.getElementById("skills-grid").innerHTML = SKILLS.map(skillCardHTML).join("");
 
 
-    // --- Projects ---
+    // Project cards with their steps.
     const STATUS_BADGE = {
       done:     { label: "Done",        className: "badge-done" },
       progress: { label: "In progress", className: "badge-progress" },
@@ -1152,7 +1117,7 @@
     document.getElementById("project-list").innerHTML = PROJECTS.map(projectHTML).join("");
 
 
-    // --- Certificates ---
+    // Certificate cards.
     function certificateHTML(cert) {
       return `
         <div class="cert">
@@ -1164,9 +1129,7 @@
     document.getElementById("cert-grid").innerHTML = CERTIFICATES.map(certificateHTML).join("");
 
 
-    /* =============================================================
-       PART 3: ANIMATIONS
-       ============================================================= */
+    /* Animations. */
 
     const SYMBOLS = "$%#@*&!?/\\<>{}[]=+~^;:|01";
     const SYMBOL_COLOURS = ["#1f8fff", "#7cc4ff", "#bfe3ff", "#3aa0ff", "#5fd0ff"];
@@ -1181,8 +1144,7 @@
     }
 
 
-    // --- 3a. Name "decoding" effect when the page loads ---
-    // Each letter shows random symbols for a moment, then settles into the real letter, left to right.
+    // Name effect: letters show random symbols, then settle left to right.
     function playNameEffect() {
       const nameHeading = document.getElementById("name");
       const parts = [
@@ -1220,8 +1182,7 @@
     }
 
 
-    // --- 3b. Symbol trail behind the mouse ---
-    // Symbols only appear over empty background, never over text or boxes.
+    // Symbol trail behind the mouse, only over empty background.
     function startSymbolTrail() {
       const canvas = document.getElementById("symbol-canvas");
       const ctx = canvas.getContext("2d");
